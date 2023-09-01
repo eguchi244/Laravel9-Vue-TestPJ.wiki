@@ -204,7 +204,7 @@ root@~LaravelVueProject # chown www-data ./ -R
 ```
 10. ブラウザでLaravelの表示を確認する  
 再度、ブラウザに [http://localhost/](http://localhost/) でアクセスして表示されればOKです。
-11. 「Laravel9をDockerで導入してみよう!」で「テストページを作成する」のセクションから学習を実施する  
+11. 「Laravel9をDockerで導入してみよう!」で続きのセクションから学習を実施する  
 終わったら下記のようにブランチを消してください。
 ```
 # 自分用ブランチを消すためにコミットはしておいてください
