@@ -102,13 +102,15 @@ $ git checkout feature/直前セクションのブランチ名
 ```
 $ git checkout -b feature/my-自分用ブランチ名
 ```
-4. 各種のセットアップをする
+4. 各種のセットアップをする  
+
+【Laravelのセットアップ（Laravelインストール後のブランチを使う場合）】
 ```
 # Dockerをビルドする
 $ docker-compose up -d
 # PHPコンテナにログインする
 $ docker-compose exec php bash
-$ cd LaravelTestProject
+$ cd LaravelVueProject
 # Composerをインストールする（Venderフォルダを作成）
 root@~# composer install
 # .envをコピーする
@@ -118,6 +120,22 @@ root@~# php artisan key:generate
 # PHPサーバーを立ち上げる
 root@~# php artisan serve
 ```
+【JSモジュールのセットアップ（Vue.jsと各種ライブラリーを導入後のブランチを使う場合）】
+```
+$ docker-compose exec node /bin/sh
+$ cd LaravelVueProject
+# 各種loaderをインストールするために npm をビルドする
+root@~# npm install && npm run dev
+# インストールされたJSモジュールを全部消す
+root@~# rm -rf node_modules
+# インストールされたJSモジュールのバージョン情報を消す
+root@~# rm -rf package-lock.json
+# npmのキャッシュをクリアする
+root@~# npm cache clear --force
+# npm(jsモジュール)を再インストールして実行する
+root@~# npm install && npm run dev
+```
+
 5. 「Laravel9をDockerで導入してみよう!」に沿って作業を実施する  
 終わったら下記に沿ってブランチを消してください。
 ```
