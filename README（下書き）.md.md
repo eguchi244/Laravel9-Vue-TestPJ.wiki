@@ -11,7 +11,7 @@ LaravelとVue.jsをDockerで構築して以下の内容を実施することを�
 
 1. Laravelを導入する
 1. Vite から Laravel Mix に戻す
-1. Veu.jsと各種ライブラリーを導入する
+1. Vue.jsと各種ライブラリーを導入する
 
 
 上記のセクションに応じてブランチ分けをしているので直前環境からすぐに作業を開始できます。
@@ -22,7 +22,7 @@ LaravelとVue.jsをDockerで構築して以下の内容を実施することを�
 1. Dockerセットアップ(feature/setup)
 1. Laravelを導入する(feature/let-us-introduce-laravel)
 1. ViteからLaravel Mixに戻す(feature/restore-vite-to-mix)
-1. Veu.jsと各種ライブラリーを導入する(vue-library-introduction)
+1. Vue.jsと各種ライブラリーを導入する(vue-library-introduction)
 
 
 ## システム構成
