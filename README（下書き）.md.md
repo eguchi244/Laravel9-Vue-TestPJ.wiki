@@ -104,7 +104,7 @@ $ git checkout -b feature/my-自分用ブランチ名
 ```
 4. 各種のセットアップをする  
 
-【Laravelのセットアップ（Laravelインストール後のブランチを使う場合）】
+【Laravelモジュールのセットアップ（Laravelインストール後のブランチを使う場合）】
 ```
 # Dockerをビルドする
 $ docker-compose up -d
