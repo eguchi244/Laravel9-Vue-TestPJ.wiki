@@ -1,12 +1,12 @@
 # Laravel9とVue.jsをDockerで導入してみよう!
 
 ## 概要
-LaravelとVue.js導入トレーニングとして下記のZennの記事で作成された環境を構築するためのレポジトリです。 
-具体的な内容は下記のZennの書籍をご覧ください。  
+LaravelとVue.js導入トレーニングとして下記のZennの記事で作成された環境を構築するためのレポジトリです。   
+具体的な内容は下記のZennの書籍をご覧ください。    
 [LaravelとVue.jsをDockerで導入してみよう!](https://zenn.dev/eguchi244_dev/articles/laravel-vue-docker-introduction-20230828)
 
 ## 目的＆内容
-LaravelとVue.jsをDockerで環境構築していきます。
+LaravelとVue.jsをDockerで環境構築していきます。  
 この README は Github から環境構築するための手順を記載したものです。
 
 ## システム構成
