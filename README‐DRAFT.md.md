@@ -79,7 +79,7 @@ root@~# php artisan key:generate
 root@~# php artisan --version
 # 念の為に権限を与える
 # PermissionDeniedエラーがでる場合の対処方法
-root@~LaravelReactProject # chown www-data ./ -R
+root@~ # chown www-data ./ -R
 # PHPコンテナからログアウトする
 root@~# exit
 ```
@@ -103,7 +103,7 @@ root@~# exit
 ```
 # nodeコンテナにログインする
 $ docker-compose exec node /bin/sh
-root@~# cd Laravel9TaskList
+root@~# cd LaravelVueProject
 # 各種loaderをインストールするために npm をビルドする
 root@~# npm install && npm run dev
 # インストールされたJSモジュールを全部消す
