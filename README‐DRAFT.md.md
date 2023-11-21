@@ -93,7 +93,7 @@ APP_PORT=8880
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
-root@~# cd Laravel9TaskList
+root@~# cd LaravelVueProject
 # キージェネレートする
 root@~# php artisan key:generate
 # PHPコンテナからログアウトする
