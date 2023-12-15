@@ -41,14 +41,6 @@ PCに下記がインストールと設定がされていること。
    * Windows ： WSL2（Ubuntu）, Curl
    * Mac ： HomeBrew
 * Docker, Docker-compose
-* PHP
-  * デフォルトでインストールされる7.x.xでOK（8.0以上推奨）
-  * WSL2の場合は php-domライブラリ, php-mysqlライブラリ もインストールする
-  ```
-  # WindowsでWSL2の場合は下記をインストールしておく
-  # インストールコマンド
-  sudo apt install -y php php-dom php-curl php-mysql
-  ```
 * composer
 * npm 
 
