@@ -112,6 +112,35 @@ root@~# npm install && npm run dev
 root@~# exit
 ```
 
+6. migrationを実行する
+```
+# PHPコンテナにログインする
+$ docker-compose exec php bash
+root@~# cd LaravelVueProject
+# migrationを実行する
+root@~# php artisan migrate:fresh
+# PHPコンテナからログアウトする
+root@~# exit
+```
+7. データーベースを確認する
+```
+# DBコンテナにログインする
+$ docker-compose exec db bash
+# MySQLにログインする(.envでアカウントを確認する)
+root@~# mysql -u <ユーザー名> -p --default-character-set=utf8mb4
+Enter password: <DBのパスワードを入力> 
+# DBを確認する
+mysql> show databases;
+# DBを選択する
+mysql> use mysql_test_db;
+# テーブルを確認する
+mysql> SHOW TABLES;
+# MySQLからログアウトする
+mysql>quit
+# DBコンテナからログアウトする
+root@~# exit
+```
+
 ## 動作確認
 1. ブラウザでLaravelのデフォルトページの表示を確認する  
 ブラウザに [http://localhost/](http://localhost/) でアクセスして表示されればOKです。
