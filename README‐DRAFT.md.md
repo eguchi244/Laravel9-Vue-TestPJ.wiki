@@ -12,7 +12,7 @@ LaravelとVue.jsをDockerで導入したテンプレートです。
 ## システム構成
 【システム構成】
 * フレームワーク ： Laravel Framework 9.x.x
-* フロントエンドフレームワーク ： LaravelMix
+* フロントエンドビルドツール ： LaravelMix
 * データベース ： MYSQL 5.7.36
 * DB管理ツール ： phpMyAdmin latest
 * PHP ： PHP 8.0.x
