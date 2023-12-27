@@ -50,8 +50,8 @@ PCに下記がインストールと設定がされていること。
 
 1. GitHubよりプロジェクトをダウンロードする
 ```
-$ git clone https://github.com/eguchi244/Laravel9-Vue-TestPJ.git
-$ cd Laravel9-Vue-TestPJ
+$ git clone https://github.com/eguchi244/laravel9-vue-build-template.git
+$ cd laravel9-vue-build-template
 ```
 2. Dockerをビルドする
 ```
@@ -61,7 +61,7 @@ $ docker-compose up -d
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
-root@~# cd LaravelVueProject
+root@~# cd laravel9-vue-build-template
 # Composer（PHPパッケージ）をインストールしてVenderフォルダを作成する
 root@~# composer install
 # .env.example ファイルをコピーして .env ファイルを生成する
