@@ -6,7 +6,7 @@ LaravelとVue.jsをDockerで導入したテンプレートです。
 [LaravelとVue.jsをDockerで導入してみよう!](https://zenn.dev/eguchi244_dev/articles/laravel-vue-docker-introduction-20230828)
 
 ## 目的＆内容
-下記のシステム構成でのテンプレートに使用することを目的にしています。 
+下記のシステム構成でのテンプレートに使用することを目的にしています。  
 この README は Github からローカル環境に構築するための手順です。
 
 ## システム構成
