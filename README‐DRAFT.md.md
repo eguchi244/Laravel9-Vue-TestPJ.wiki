@@ -22,7 +22,7 @@ LaravelとVue.jsをDockerで導入したテンプレートです。
 
 【ディレクトリ構成】
 ```
-Laravel9-Vue-TestPJ（ルートディレクトリ）
+laravel9-vue-build-template（ルートディレクトリ）
 ├── docker-compose.yml
 ├── docker 
 │   ├── php 
