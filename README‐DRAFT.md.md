@@ -1,17 +1,18 @@
-# Laravel9とVue.jsをDockerで導入してみよう!
+# Laravel9_Vue.jsテンプレート
 
 ## 概要
-LaravelとVue.js導入トレーニングとして下記のZennの記事で作成された環境を構築するためのレポジトリです。   
-Zennの記事の具体的な内容は下記をご覧ください。    
+LaravelとVue.jsをDockerで導入したテンプレートです。  
+下記のZennの記事によって構築されました。具体的な内容は記事を参照してください。   
 [LaravelとVue.jsをDockerで導入してみよう!](https://zenn.dev/eguchi244_dev/articles/laravel-vue-docker-introduction-20230828)
 
 ## 目的＆内容
-LaravelとVue.jsをDockerで環境構築していきます。  
-この README は Github から環境構築するための手順を記載したものです。
+下記のシステム構成でのテンプレートに使用することを目的にしています。 
+この README は Github からローカル環境に構築するための手順です。
 
 ## システム構成
 【システム構成】
-* フレームワーク ： Laravel Framework 9.x.x(LaravelMix)
+* フレームワーク ： Laravel Framework 9.x.x
+* フロントエンドフレームワーク ： LaravelMix
 * データベース ： MYSQL 5.7.36
 * DB管理ツール ： phpMyAdmin latest
 * PHP ： PHP 8.0.x
