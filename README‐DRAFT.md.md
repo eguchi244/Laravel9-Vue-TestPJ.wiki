@@ -61,7 +61,7 @@ $ docker-compose up -d
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
-root@~# cd laravel9-vue-build-template
+root@~# cd LaravelVueProject
 # Composer（PHPパッケージ）をインストールしてVenderフォルダを作成する
 root@~# composer install
 # .env.example ファイルをコピーして .env ファイルを生成する
